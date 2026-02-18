@@ -37,6 +37,11 @@ pip install -r requirements.txt
 py -m src.train_and_forecast
 ```
 
+## Run XGBoost Bottom-Up (Category) Forecast
+```powershell
+py -m src.train_xgb_by_category
+```
+
 ## Run Tests
 ```powershell
 py -m pytest -q
@@ -44,10 +49,14 @@ py -m pytest -q
 
 ## Outputs
 - Forecast CSV: `outputs/forecasts/forecast_next_7_days.csv`
+- Forecast CSV (XGB bottom-up): `outputs/forecasts/forecast_next_7_days_xgb_bottom_up.csv`
 - Model comparison: `outputs/models/model_comparison.csv`
+- Model comparison (SARIMAX vs XGB bottom-up): `outputs/models/model_comparison_bottom_up.csv`
 - Fold metrics: `outputs/models/fold_metrics.csv`
+- Fold metrics (XGB bottom-up): `outputs/models/fold_metrics_xgb_bottom_up.csv`
 - Selected model artifact: `outputs/models/selected_model.pkl`
 - Run summary: `outputs/models/run_summary.txt`
+- Run summary (XGB bottom-up): `outputs/models/run_summary_xgb_bottom_up.txt`
 - CV plots and residual diagnostics: `outputs/models/*.png`
 
 ## EDA Notebook
@@ -65,4 +74,3 @@ Notebook covers:
 - Missing dates are treated as zero-sales days.
 - Forecasts and confidence bounds are clipped to non-negative values.
 - No external regressors are used in v1.
-

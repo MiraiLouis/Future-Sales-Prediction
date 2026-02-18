@@ -133,3 +133,18 @@ def select_model(summary_df: pd.DataFrame, specs: list[ModelSpec]) -> pd.DataFra
         columns=["complexity"]
     )
 
+
+def summarize_fold_metrics(
+    fold_df: pd.DataFrame, model_col: str = "model_name"
+) -> pd.DataFrame:
+    """Aggregate fold metrics into CV summary metrics."""
+    required_cols = {model_col, "mae", "rmse", "smape"}
+    missing = required_cols - set(fold_df.columns)
+    if missing:
+        raise ValueError(f"Missing required metric columns: {sorted(missing)}")
+    return (
+        fold_df.groupby(model_col, as_index=False)[["mae", "rmse", "smape"]]
+        .mean()
+        .rename(columns={model_col: "model_name", "mae": "cv_mae", "rmse": "cv_rmse", "smape": "cv_smape"})
+        .sort_values("cv_mae")
+    )

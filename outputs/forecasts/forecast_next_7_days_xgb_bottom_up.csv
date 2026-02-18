@@ -1,0 +1,8 @@
+date,predicted_sales,lower_95,upper_95,model_name,train_end_date
+2018-12-31,5213.62,0.0,9024.52,xgb_bottom_up_category_direct,2018-12-30
+2019-01-01,3739.51,0.0,4350.95,xgb_bottom_up_category_direct,2018-12-30
+2019-01-02,2390.49,0.0,4382.15,xgb_bottom_up_category_direct,2018-12-30
+2019-01-03,1321.26,0.0,0.0,xgb_bottom_up_category_direct,2018-12-30
+2019-01-04,1974.1,0.0,3389.8,xgb_bottom_up_category_direct,2018-12-30
+2019-01-05,3674.36,0.0,10405.89,xgb_bottom_up_category_direct,2018-12-30
+2019-01-06,3305.7,0.0,8044.35,xgb_bottom_up_category_direct,2018-12-30
