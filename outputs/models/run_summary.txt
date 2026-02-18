@@ -1,0 +1,26 @@
+Selected model: sarimax_111_0117
+Cross-validation metrics (mean):
+      model_name      cv_mae     cv_rmse  cv_smape  selected
+sarimax_111_0117 1921.223354 2357.899135 69.471860      True
+sarimax_211_1117 1894.337173 2346.386089 68.863076     False
+sarimax_112_1117 1905.687214 2364.160549 68.978621     False
+sarimax_211_0117 1908.114369 2341.569936 69.198801     False
+sarimax_111_1117 1912.172750 2362.392425 69.241210     False
+sarimax_112_0117 1915.079383 2358.064526 69.169196     False
+holt_winters_add 1936.113743 2353.892019 69.887612     False
+sarimax_112_1107 2215.374697 2861.468316 74.691660     False
+sarimax_211_1107 2225.257931 2901.280596 71.804727     False
+sarimax_111_1107 2261.751219 2923.880699 72.644757     False
+  seasonal_naive 2596.919021 3490.226779 89.941613     False
+           naive 3814.054682 4400.820186 97.574759     False
+Forecast period: 2018-12-31 to 2019-01-06
+Forecast total sales: 19651.38
+Daily breakdown:
+      date  predicted_sales
+2018-12-31          3297.75
+2019-01-01          3301.06
+2019-01-02          1773.39
+2019-01-03          1108.16
+2019-01-04          3182.52
+2019-01-05          3810.95
+2019-01-06          3177.55
